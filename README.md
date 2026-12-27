@@ -25,7 +25,7 @@ Terraform atom that provisions an AWS ElastiCache **Redis replication group** wi
 
 ```hcl
 module "redis" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-replication-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-replication-group-aws.git?ref=v1.2.0"
 
   # tf-label naming
   namespace = "eg"
